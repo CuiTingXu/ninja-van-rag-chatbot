@@ -1,0 +1,82 @@
+当前目录是我为完成一个作业的项目代码，我的作业选题和要求你可以看Capstone B Ninja Van.docx文件，然后上传的截图是我们小组的一个任务分配情况，我是kk，我负责的是AI Customer Service（RAG Chatbot），然后需要代码、然后我这个部分的report，完整的report包括项目背景与目标、要解决的问题、数据来源/数据集、方法或模型、结果与发现
+、遇到的困扰很久问题与解决方式，不过我只需要关注我这个部分的report。
+我现在需要你做的是，一方面你去看完我上传的文档和截图，完整的了解我的整个作业的背景、情况以及要求，然后重点了解我（KK）需要做什么内容，我需要交付的内容，其实就是完整的知道我该在这次作业中需要干什么；另一方面，请你完整的阅读我当前目录的整个项目代码，这是我为完成此次作业写的一个出版的代码和输出结果。
+弄完上面两步之后，帮我检查我的项目代码有没有按照作业要求完成？结果如何？我这部分的工作有没有全部完成？没有的话就完善代码全部完成并适当优化提升，写一个md格式的作业完成报告，再写一个该作业的启动演示的文档说明md文件。
+最终交付物 / 结论 / 建议和（帮我想一下我pre的话，我做的部分可能遇到什么问题，然后我怎么解决的）
+我是KK，现在请你根据我上传的文档和截图的信息，以及我的文字，告诉我这整个项目我需要做什么，时间截点是？
+
+
+
+
+
+
+toolName: view_folder
+            
+status: success
+          
+f:\TRAE\Trae_international\projects_2026\04\liuxindan_450\ed1\ed1_ai\ed1_ai\reports
+          
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: f:\TRAE\Trae_international\projects_2026\04\liuxindan_450\ed1\ed1_ai\ed1_ai\reports\How_To_Run.md
+          
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: f:\TRAE\Trae_international\projects_2026\04\liuxindan_450\ed1\ed1_ai\ed1_ai\reports\Verification_Test_Report.md
+          
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: f:\TRAE\Trae_international\projects_2026\04\liuxindan_450\ed1\ed1_ai\ed1_ai\reports\Presentation_Outline_KK.md
+          
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: f:\TRAE\Trae_international\projects_2026\04\liuxindan_450\ed1\ed1_ai\ed1_ai\reports\Review_Report.md
+          
+**MD 文件更新了吗？**
+- 已更新为全英文并补全内容的 md（都在 [reports/](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/reports) ）：
+  - [Customer_Support_Agent_Report.md](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/reports/Customer_Support_Agent_Report.md)（你 KK 部分的完整 report）
+  - [How_To_Run.md](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/reports/How_To_Run.md)（运行/演示说明）
+  - [Verification_Test_Report.md](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/reports/Verification_Test_Report.md)（验证测试报告）
+  - [Presentation_Outline_KK.md](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/reports/Presentation_Outline_KK.md)（你汇报用的 outline）
+  - [Review_Report.md](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/reports/Review_Report.md)（项目 review）
+
+**你最后需要交付哪些（按“你 KK 这部分”）**
+- 代码（你的模块本体 + demo + 测试）：
+  - [chatbot/agent.py](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/chatbot/agent.py)
+  - [streamlit_app.py](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/streamlit_app.py)
+  - [main.py](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/main.py)
+  - [test_chatbot.py](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/test_chatbot.py)
+- 数据（让你的 demo/测试可复现）：
+  - [data/faqs.json](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/data/faqs.json)
+  - [data/tracking.json](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/data/tracking.json)
+  - [data/control_tower_results.json](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/data/control_tower_results.json)
+- 文档（你 report + 如何运行/演示）：
+  - 必交（你部分 report）：[Customer_Support_Agent_Report.md](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/reports/Customer_Support_Agent_Report.md)
+  - 强烈建议一起交（帮助老师复现 + 加分）：[How_To_Run.md](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/reports/How_To_Run.md) + [Verification_Test_Report.md](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/reports/Verification_Test_Report.md)
+  - 你上台/视频讲解用：[Presentation_Outline_KK.md](file:///f:/TRAE/Trae_international/projects_2026/04/liuxindan_450/ed1/ed1_ai/ed1_ai/reports/Presentation_Outline_KK.md)
+
+如果你告诉我“你们最终是交一份总报告 + 总仓库压缩包”还是“每人交自己的部分”，我可以再按你们的提交格式给你一个最精简的“交付清单（只保留必要文件）”。

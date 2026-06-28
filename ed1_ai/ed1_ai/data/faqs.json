@@ -1,0 +1,66 @@
+[
+    {
+        "question": "How can I track my Olist order in Brazil?",
+        "answer": "You can track your shipment on our website or mobile app by entering your tracking ID to see real-time status updates. Olist orders are typically handled by Ninja Van for last-mile delivery."
+    },
+    {
+        "question": "What are the delivery hours in Sao Paulo (São Paulo)?",
+        "answer": "Standard delivery hours in Sao Paulo are Monday to Saturday, 9 AM to 10 PM. During peak seasons (e.g., Carnival), additional delays may occur due to high demand."
+    },
+    {
+        "question": "What logistics support is available in Rio de Janeiro?",
+        "answer": "We operate a major sorting hub in Rio de Janeiro to support fast deliveries in the city and nearby areas. You can check detailed coverage in the app."
+    },
+    {
+        "question": "What happens if my Olist delivery attempt fails?",
+        "answer": "If the first delivery attempt fails, we will try a second delivery attempt at no additional cost. You can also reschedule the delivery time in our system. If three attempts fail, the parcel will be returned to the Olist warehouse."
+    },
+    {
+        "question": "How do I change the delivery address for my Olist order?",
+        "answer": "Before the parcel enters the sorting hub, you can contact Olist support or update the address through Ninja Van. If the parcel is already out for delivery, changing the address may cause an additional 24–48 hours delay."
+    },
+    {
+        "question": "Does Ninja Van support nationwide shipping across Brazil?",
+        "answer": "Yes. In partnership with Olist, we support deliveries across all 26 states and the Federal District, including remote areas."
+    },
+    {
+        "question": "What does the tracking status \"In Transit\" mean?",
+        "answer": "\"In Transit\" means your parcel is moving through our logistics network (pickup, sorting, line-haul transport, or transfer between hubs). You can check the latest scan in your tracking history for the most recent checkpoint."
+    },
+    {
+        "question": "Why has my tracking not been updated recently?",
+        "answer": "Tracking updates appear when the parcel is scanned at a checkpoint. If there are no recent scans, it may be between hubs, waiting for the next scheduled scan, or affected by congestion. If there is no update for 24–48 hours, please contact support."
+    },
+    {
+        "question": "Can I reschedule my delivery time?",
+        "answer": "Yes. If your parcel is eligible, you can reschedule delivery in the app/website. Rescheduling may add additional processing time depending on hub workload and route availability."
+    },
+    {
+        "question": "Can I change the delivery address after the parcel is out for delivery?",
+        "answer": "Address changes after dispatch may not be guaranteed and can cause delays. If you need to change the address urgently, contact support as soon as possible with your tracking ID."
+    },
+    {
+        "question": "Do you deliver on Sundays or public holidays?",
+        "answer": "Delivery schedules vary by region and local regulations. In some areas, delivery may be limited on Sundays or public holidays. Check the latest regional update and your tracking ETA for the most accurate expectation."
+    },
+    {
+        "question": "What should I do if my parcel is marked \"Delivered\" but I did not receive it?",
+        "answer": "First, check with household members, neighbors, or building reception. Then review proof-of-delivery information (if available). If it is still missing, contact support with your tracking ID for investigation."
+    },
+    {
+        "question": "Do you provide proof of delivery (POD)?",
+        "answer": "In many cases, we provide proof of delivery such as delivery time and location confirmation. Availability depends on carrier workflow and local policy. Contact support if you need a POD record."
+    },
+    {
+        "question": "What happens if my parcel is damaged during delivery?",
+        "answer": "If you receive a damaged parcel, document the condition (photos) and report it as soon as possible through the platform or support channel. We will follow the claim and investigation process based on policy."
+    },
+    {
+        "question": "How do I contact customer support?",
+        "answer": "You can contact support through the app/website help center. If your request is urgent or sensitive (complaints/refunds/compensation), provide your tracking ID to speed up handling."
+    },
+    {
+        "question": "What is the typical reason for delivery delays?",
+        "answer": "Common reasons include peak-season volume, hub congestion, severe weather, traffic incidents, or local disruptions (e.g., strikes). For system-level context, ask about delays or a specific region; for case-level context, provide your tracking ID."
+    }
+]

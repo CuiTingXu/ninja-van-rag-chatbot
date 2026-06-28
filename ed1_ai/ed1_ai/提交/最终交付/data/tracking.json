@@ -1,0 +1,35 @@
+{
+    "SHP123456": {
+        "status": "In Transit",
+        "location": "Singapore Sorting Center",
+        "eta": "2026-04-16",
+        "sender": "Shopee Seller A",
+        "receiver": "John Doe",
+        "history": [
+            {"time": "2026-04-13 10:00", "event": "Picked up from seller"},
+            {"time": "2026-04-14 08:30", "event": "Arrived at sorting center"}
+        ]
+    },
+    "SHP789012": {
+        "status": "Delivered",
+        "location": "Jakarta, Indonesia",
+        "eta": "2026-04-13",
+        "sender": "Lazada Store B",
+        "receiver": "Jane Smith",
+        "history": [
+            {"time": "2026-04-11 09:00", "event": "Out for delivery"},
+            {"time": "2026-04-13 14:20", "event": "Successfully delivered"}
+        ]
+    },
+    "SHP456789": {
+        "status": "Delayed",
+        "location": "Kuala Lumpur Hub",
+        "eta": "2026-04-18 (Original: 2026-04-15)",
+        "sender": "Global Tech Co.",
+        "receiver": "Bob Lee",
+        "history": [
+            {"time": "2026-04-12 11:00", "event": "Shipment received at hub"},
+            {"time": "2026-04-14 15:00", "event": "Delayed due to extreme weather"}
+        ]
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "agent_1_demand_forecast": {
+        "sao_paulo": {
+            "prediction": "High volume expected next 48h",
+            "reason": "Brazilian Carnival season start",
+            "impact": "Possible 12h processing delay at SP hub"
+        },
+        "rio_de_janeiro": {
+            "prediction": "Normal volume",
+            "reason": "Stable demand pattern",
+            "impact": "No significant impact"
+        }
+    },
+    "agent_2_route_optimization": {
+        "hub_01_sp": {
+            "status": "Optimized",
+            "improvement": "15% fuel cost reduction",
+            "new_routes": ["SP-East-A", "SP-West-B"],
+            "driver_status": "All routes assigned"
+        },
+        "hub_02_rj": {
+            "status": "In Progress",
+            "improvement": "Awaiting final traffic data",
+            "new_routes": [],
+            "driver_status": "3 standby drivers available"
+        }
+    },
+    "agent_3_delivery_risk": {
+        "SHP123456": {
+            "risk_score": 0.15,
+            "risk_level": "Low",
+            "primary_threat": "None",
+            "recommendation": "Proceed as normal"
+        },
+        "SHP789012": {
+            "risk_score": 0.85,
+            "risk_level": "High",
+            "primary_threat": "Heavy rain in Curitiba area",
+            "recommendation": "Reroute through Hub-B or hold for 6h"
+        },
+        "SHP456789": {
+            "risk_score": 0.45,
+            "risk_level": "Medium",
+            "primary_threat": "Local strike in Minas Gerais",
+            "recommendation": "Monitor situation closely, expect 24h delay"
+        }
+    }
+}
